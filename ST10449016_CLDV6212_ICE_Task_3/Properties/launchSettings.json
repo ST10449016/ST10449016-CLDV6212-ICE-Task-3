@@ -1,0 +1,9 @@
+{
+  "profiles": {
+    "ST10449016_CLDV6212_ICE_Task_3": {
+      "commandName": "Project",
+      "commandLineArgs": "--port 7053",
+      "launchBrowser": false
+    }
+  }
+}
